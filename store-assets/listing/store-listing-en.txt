@@ -1,0 +1,19 @@
+APP NAME (max 30 chars)
+ScanMaster
+
+SHORT DESCRIPTION (max 80 chars)
+Scan documents, crop, filter & save as PDF. Share instantly. Works offline.
+
+FULL DESCRIPTION (max 4000 chars)
+ScanMaster turns your phone into a simple document scanner.
+
+• Capture single or multiple pages with your camera
+• Drag corners to crop exactly how you want
+• Apply filters, rotate, and fine-tune before saving
+• Save as PDF on your device — no account needed
+• Share PDFs via WhatsApp, email, or any app
+• Recent PDFs on home screen — rename, share, or delete
+
+Everything works offline. Your scans stay on your phone.
+
+Perfect for receipts, notes, ID copies, homework, and office documents.
